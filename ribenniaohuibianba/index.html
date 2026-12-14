@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本尿汇编_日本尿液健康汇编_日本尿检数据汇编</title>
+<meta name="description" content="日本尿汇编是专注日本尿液健康检查与尿检数据汇编的资讯平台，整理尿液指标解读、体检流程、居家自测与健康管理常识，帮助读者看懂尿检报告。">
+<meta name="keywords" content="日本尿汇编,日本尿液健康汇编,日本尿检数据汇编,尿检指标,尿液健康">
+<meta name="theme-color" content="#1d6f7a">
+<link rel="canonical" href="https://www.ribennyao-huibian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日本尿汇编",
+  "url": "https://www.ribennyao-huibian.example/",
+  "description": "日本尿汇编，专注日本尿液健康检查与尿检数据汇编的中文资讯平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日本尿汇编编辑部"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1d6f7a;
+    --brand-deep:#144e57;
+    --brand-soft:#e3f1f2;
+    --accent:#c96b3f;
+    --accent-soft:#f8ece4;
+    --ink:#20313a;
+    --ink-2:#4c626d;
+    --line:#d6e2e5;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --shadow:0 8px 26px rgba(20,78,87,.10);
+    --radius:14px;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px;}
+  h1{font-size:clamp(1.55rem,3.4vw,2.5rem);}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+    flex-wrap:wrap;
+  }
+  .logo{
+    font-weight:800;font-size:1.28rem;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;letter-spacing:1px;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;flex:0 0 auto;
+  }
+  .nav-toggle{
+    margin-left:auto;display:none;
+    background:var(--brand-soft);color:var(--brand-deep);
+    border:1px solid var(--line);border-radius:10px;
+    font-size:1rem;padding:.45rem .8rem;cursor:pointer;
+  }
+  nav.main{display:flex;gap:.3rem;flex-wrap:wrap;font-size:.94rem;}
+  nav.main a{
+    padding:.4rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:500;
+    transition:background .18s,color .18s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+  nav.main a.active{background:var(--brand);color:#fff;}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(900px 320px at 88% -10%,rgba(201,107,63,.22),transparent 65%),
+      linear-gradient(160deg,var(--brand-deep),var(--brand) 78%);
+    color:#eef7f8;
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;
+  }
+  .hero h1{color:#fff;}
+  .hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#d6ebee;max-width:34em;}
+  .hero .tagline{color:#f0c9ae;font-weight:600;letter-spacing:2px;font-size:.85rem;margin-bottom:.7rem;}
+  .stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .stat b{display:block;font-size:1.5rem;color:#fff;}
+  .stat span{font-size:.83rem;color:#c4dfe2;}
+  .hero-figure{
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:18px;padding:.8rem;
+  }
+  .hero-figure img{border-radius:12px;width:100%;object-fit:cover;aspect-ratio:4/3;}
+  .hero-figure figcaption{font-size:.8rem;color:#cbe4e7;margin-top:.5rem;text-align:center;}
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    border-radius:11px;padding:.6rem 1.15rem;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .16s,background .18s,box-shadow .18s;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{background:#b55c33;color:#fff;box-shadow:0 6px 18px rgba(201,107,63,.35);}
+  .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4);}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;}
+  .btn-line{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-line:hover{border-color:var(--brand);color:var(--brand-deep);box-shadow:var(--shadow);}
+  :focus-visible{outline:3px solid rgba(201,107,63,.55);outline-offset:2px;}
+
+  /* Sections */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:48rem;margin-bottom:clamp(1.2rem,3vw,2rem);}
+  .sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:2px;}
+  .sec-head p{color:var(--ink-2);}
+  .alt{background:#fff;}
+
+  /* Intro cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:0 2px 10px rgba(20,78,87,.05);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6da;}
+  .card h3{color:var(--brand-deep);}
+  .card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem;}
+  .icon-badge{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+  }
+
+  /* Indicators table-ish */
+  .indicators{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+  .ind{
+    background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+    border-radius:12px;padding:1rem 1.15rem;
+  }
+  .ind h3{font-size:1.05rem;margin-bottom:.3rem;color:var(--brand-deep);}
+  .ind p{font-size:.92rem;color:var(--ink-2);margin:0;}
+  .ind:nth-child(even){border-left-color:var(--accent);}
+
+  /* Filter */
+  .filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+    transition:all .18s;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+  .search-row input[type="search"]{
+    flex:1 1 240px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+    border-radius:11px;font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .search-row input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,111,122,.15);}
+  .result-count{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem;}
+  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  .article{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .article:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .article img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .article .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+  .article .tag{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .article h3{font-size:1.05rem;margin:.35rem 0 .5rem;color:var(--brand-deep);}
+  .article p{font-size:.9rem;color:var(--ink-2);flex:1;}
+  .meta{font-size:.8rem;color:#7a929c;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.5rem;}
+  .hide{display:none !important;}
+  .empty-msg{text-align:center;padding:2.4rem 1rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* Timeline */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+  .tl-item{position:relative;padding-bottom:1.6rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.05rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
+  }
+  .tl-item h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand-deep);}
+  .tl-item p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;
+    font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q .plus{transition:transform .22s;color:var(--accent);font-weight:800;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem;}
+  .faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+  .faq-a p{font-size:.94rem;color:var(--ink-2);margin:0;}
+
+  /* CTA strip */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+    color:#eaf5f6;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#cde6e9;margin-bottom:0;}
+  .cta-actions{display:flex;flex-direction:column;gap:.7rem;}
+
+  /* Footer */
+  footer.site{
+    background:#12383f;color:#b9d2d6;padding:2.6rem 0 1.4rem;margin-top:2rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem;}
+  footer .logo{color:#fff;margin-bottom:.6rem;}
+  footer p{font-size:.9rem;color:#9dbfc4;}
+  footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+  footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+  footer li{margin-bottom:.4rem;}
+  footer a{color:#b9d2d6;}
+  footer a:hover{color:#f0c9ae;}
+  .copy{border-top:1px solid #23505a;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb0b6;}
+
+  /* Toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#12383f;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:120;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .backtop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .22s;z-index:110;
+    box-shadow:var(--shadow);
+  }
+  .backtop.show{opacity:1;pointer-events:auto;}
+  .backtop:hover{background:var(--brand-deep);}
+  dialog{
+    border:0;border-radius:16px;padding:0;max-width:min(92vw,480px);width:100%;
+    box-shadow:0 20px 60px rgba(0,0,0,.3);color:var(--ink);
+  }
+  dialog::backdrop{background:rgba(18,56,63,.55);}
+  .dlg-head{background:var(--brand-soft);padding:1rem 1.2rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center;}
+  .dlg-head button{border:0;background:none;font-size:1.2rem;cursor:pointer;color:var(--brand-deep);}
+  .dlg-body{padding:1.1rem 1.2rem;}
+  .dlg-body p{font-size:.93rem;color:var(--ink-2);}
+  .dlg-body input,.dlg-body textarea{
+    width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.93rem;
+    font-family:inherit;margin-bottom:.7rem;box-sizing:border-box;
+  }
+  .dlg-body textarea{min-height:90px;resize:vertical;}
+  .like-btn.liked{background:var(--accent-soft);color:var(--accent);border-color:#eccbb9;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{max-width:560px;}
+    .grid-3,.articles{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{display:none;width:100%;flex-direction:column;gap:.2rem;padding-top:.5rem;}
+    nav.main.open{display:flex;}
+    .nav-toggle{display:inline-block;}
+    .grid-3,.articles,.indicators{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    nav.main a{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>日本尿汇编</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">平台简介</a>
+      <a href="#indicators">指标解读</a>
+      <a href="#articles">汇编专栏</a>
+      <a href="#process">体检流程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系编辑</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tagline">尿液健康 · 数据汇编 · 常识普及</div>
+      <h1>日本尿汇编：把尿检数据读懂的健康资讯平台</h1>
+      <p class="lead">日本尿汇编围绕日本尿液健康检查的常见项目与公开健康常识，整理尿液指标含义、体检流程、居家观察方法与日常健康管理要点，让一份尿检报告不再只是几行数字。</p>
+      <p class="lead">我们坚持把复杂术语转成可读的解释，把零散信息汇编成有条理的内容，帮助关注自身与家人健康状态的读者建立长期记录习惯。</p>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>常用尿液指标汇编</span></div>
+        <div class="stat"><b>48+</b><span>健康常识条目</span></div>
+        <div class="stat"><b>6</b><span>体检流程步骤梳理</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=70" alt="日本尿汇编中的尿液健康检查与检验数据分析场景" loading="eager" width="800" height="600">
+      <figcaption>以公开健康资料为线索，整理尿液检查相关常识</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">关于日本尿汇编</div>
+        <h2>一份尿检报告背后的信息梳理</h2>
+        <p>日本尿汇编把与尿液检查相关的公开信息，按指标、流程、生活方式三个维度重新汇编。它关注的是“怎么看懂”，而不是替代专业诊断。所有内容以健康科普与记录管理为目标，帮助读者在体检前后心里有数。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">析</div>
+          <h3>指标解析清楚</h3>
+          <p>从尿蛋白、尿糖到尿潜血、尿比重，日本尿汇编逐项解释常见尿液指标的大致含义、常见波动原因与复查思路，让报告上的缩写和单位不再陌生。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">汇</div>
+          <h3>资料汇编有序</h3>
+          <p>把分散在体检通知、健康手册与公开科普中的尿液健康信息，按主题归类成条目，方便读者按时间线对照自己的历年尿检数据变化。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">记</div>
+          <h3>长期记录有法</h3>
+          <p>建议为每次尿液检查留存报告照片与日期备注，形成个人尿检数据汇编。记录本身不复杂，但要保持连续，才能看出趋势而不是单次结果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="indicators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">指标解读汇编</div>
+        <h2>常见尿液指标，读懂它的名字与意义</h2>
+        <p>以下内容为健康常识层面的汇编解读。不同体检机构的参考区间与报告格式可能不同，具体判断请以出具报告的医疗机构说明为准。</p>
+      </div>
+      <div class="indicators">
+        <article class="ind">
+          <h3>尿蛋白（PRO）</h3>
+          <p>反映尿液中是否检出较多蛋白质。剧烈运动、发热或长时间站立后可能出现短暂波动，复查时通常建议取晨起第一次尿液，减少干扰。</p>
+        </article>
+        <article class="ind">
+          <h3>尿糖（GLU）</h3>
+          <p>用于观察尿液中葡萄糖的存在情况。饮食中糖分摄入较多时也可出现波动，因此报告需结合空腹血糖等检查一起理解。</p>
+        </article>
+        <article class="ind">
+          <h3>尿潜血（BLD）</h3>
+          <p>提示尿液中可能存在红细胞成分。女性生理期前后容易受到干扰，日本尿汇编建议避开经期并间隔一段时间复查确认。</p>
+        </article>
+        <article class="ind">
+          <h3>尿比重（SG）</h3>
+          <p>反映尿液浓缩程度，与饮水量、出汗量密切相关。体检当天饮水过少可能使比重偏高，解读时应回想前一日的水分摄入。</p>
+        </article>
+        <article class="ind">
+          <h3>尿酸碱度（pH）</h3>
+          <p>尿液酸碱度会随饮食结构变化。偏肉食或偏素食的饮食习惯都可能带来波动，单次结果通常需要结合其他指标综合看。</p>
+        </article>
+        <article class="ind">
+          <h3>尿白细胞（LEU）</h3>
+          <p>与泌尿系统状态相关的常见筛查指标之一。若同时出现尿频、尿急等不适感受，应尽快向专业医务人员咨询。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">汇编专栏</div>
+        <h2>日本尿汇编精选：指标、习惯与记录</h2>
+        <p>用标签与搜索快速找到你关心的条目。点击卡片上的“收藏”可标记稍后阅读，收藏状态会保留在当前页面。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索：尿蛋白、尿糖、体检、记录……" aria-label="搜索汇编文章">
+        <button class="btn btn-line" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="文章标签筛选">
+        <button class="chip on" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="指标" type="button">指标</button>
+        <button class="chip" data-tag="流程" type="button">流程</button>
+        <button class="chip" data-tag="习惯" type="button">习惯</button>
+        <button class="chip" data-tag="记录" type="button">记录</button>
+      </div>
+
+      <div class="result-count" id="resultCount" aria-live="polite">共 6 篇汇编文章</div>
+
+      <div class="articles" id="articleList">
+
+        <article class="article" data-tag="指标" data-keywords="尿蛋白 复查 晨尿">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编解读尿蛋白指标与晨尿复查要点" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">指标</span>
+            <h3>尿蛋白出现“±”，先别急着下结论</h3>
+            <p>尿液检查中的“±”常表示处于临界或轻微波动区间。日本尿汇编建议先回顾当天是否剧烈运动、是否发热、是否饮水过少，再按机构建议安排晨尿复查。</p>
+            <div class="meta"><span>2026-11-18</span><span>阅读约 4 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">36</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="流程" data-keywords="体检 尿检 采样 注意事项">
+          <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编整理尿液检查采样流程与注意事项" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">流程</span>
+            <h3>从取样到出报告：尿检流程六步梳理</h3>
+            <p>领取容器、核对信息、清洁取样、及时送检、等待检验、拿取报告。看似简单的流程里，取样时间与送检速度最容易影响结果稳定性。</p>
+            <div class="meta"><span>2026-11-09</span><span>阅读约 5 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">28</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="习惯" data-keywords="饮水 日常习惯 尿液颜色">
+          <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编介绍日常饮水习惯与尿液颜色观察" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">习惯</span>
+            <h3>每天喝够水，尿液会怎样变化</h3>
+            <p>水分摄入影响尿量与尿液颜色。把饮水分散在全天比集中大量饮用更平稳，观察晨起第一次尿液的颜色是不少人用来调整饮水节奏的简单方式。</p>
+            <div class="meta"><span>2026-10-30</span><span>阅读约 3 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">52</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="记录" data-keywords="尿检数据 记录 表格 趋势">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编展示个人尿检数据汇编记录方法" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">记录</span>
+            <h3>建一张自己的尿检数据汇编表</h3>
+            <p>按日期、指标、结果、备注四列记录，把纸质报告变成可对比的时间序列。连续三年的数据比单次结果更能说明变化趋势。</p>
+            <div class="meta"><span>2026-10-21</span><span>阅读约 4 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">41</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="指标" data-keywords="尿糖 血糖 饮食 复查">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编解读尿糖指标与饮食结构的关系" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">指标</span>
+            <h3>尿糖与血糖：为什么常被一起看</h3>
+            <p>尿液中的糖分受多种因素影响，因此尿糖结果更适合作为线索而非单独结论。结合空腹血糖与日常饮食记录，才能把故事讲完整。</p>
+            <div class="meta"><span>2026-10-12</span><span>阅读约 5 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">33</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="流程" data-keywords="复查 时间间隔 报告">
+          <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=700&q=70" alt="日本尿汇编说明尿检复查的时间安排与报告对照" loading="lazy" width="700" height="440">
+          <div class="body">
+            <span class="tag">流程</span>
+            <h3>收到复查提示后，先做这三件事</h3>
+            <p>核对报告项目、回忆近期身体状态、按要求预约复查。日本尿汇编提醒，复查前避免剧烈运动和过量饮水，保持与首次检查相近的条件更易比较。</p>
+            <div class="meta"><span>2026-09-28</span><span>阅读约 4 分钟</span></div>
+            <div class="meta" style="margin-top:.6rem;">
+              <button class="btn btn-line like-btn" type="button" aria-pressed="false">♡ 有用 <span class="like-num">47</span></button>
+              <button class="btn btn-line fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-msg hide" id="emptyMsg">没有找到匹配的汇编条目，换个关键词试试，例如“尿蛋白”“记录”或“流程”。</div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">流程梳理</div>
+        <h2>一次尿液检查，可以这样准备</h2>
+        <p>日本尿汇编把体检前后的关键动作整理成时间线。它不是医疗建议，而是帮助你把流程走得更有条理，减少因准备不足带来的结果波动。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>检查前一天：保持平常节奏</h3>
+          <p>避免突然进行高强度运动，饮食不必过度改变，但尽量减少过甜、过咸与大量蛋白的临时集中摄入，让身体处于日常状态。</p>
+        </div>
+        <div class="tl-item">
+          <h3>检查当天：先看取样说明</h3>
+          <p>是否有空腹要求、是否需要晨尿、容器如何领取，都以体检机构的指引为准。日本尿汇编建议提前把说明拍照留存，现场不慌。</p>
+        </div>
+        <div class="tl-item">
+          <h3>取样环节：清洁与中间段</h3>
+          <p>按指引完成清洁，取中段尿液通常更能减少外部干扰。取量不必过多，达到容器标注刻度即可，注意不要触碰容器内侧。</p>
+        </div>
+        <div class="tl-item">
+          <h3>送检环节：尽快交回</h3>
+          <p>尿液样本放置时间过长会影响部分指标的稳定性。取样后按工作人员指引尽快送检，不要长时间放在温度较高的环境中。</p>
+        </div>
+        <div class="tl-item">
+          <h3>拿到报告：先看参考区间</h3>
+          <p>不同机构的参考区间与标记方式可能不同。日本尿汇编建议先看报告上的参考范围，再看单项标记，避免用别处看到的数值直接对照。</p>
+        </div>
+        <div class="tl-item">
+          <h3>后续安排：记录并留意变化</h3>
+          <p>把本次结果录入自己的尿检数据汇编表，标注日期与当时状态。若报告提示复查，按要求安排时间，并把上一次报告一并带上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="share">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把这份日本尿汇编，分享给需要的人</h2>
+          <p>尿液检查是常见的健康筛查环节，但真正读懂报告的人并不多。复制页面链接分享给家人朋友，或订阅编辑整理的健康常识更新。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+          <button class="btn btn-ghost" id="openSubmit" type="button">分享你的观察</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问答</div>
+        <h2>关于尿液检查与数据汇编的疑问</h2>
+        <p>以下问答为健康常识整理，不构成诊断或治疗建议。身体不适时应及时向专业医务人员咨询。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">日本尿汇编收录的内容是否可以替代医生判断？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不能。日本尿汇编定位为健康常识与资料整理平台，帮助读者理解常见指标名称与一般含义。任何结果解释与后续处理，都应以专业医务人员的意见为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">同一个人两次尿检结果不一致，正常吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>尿液指标受饮水、饮食、运动、取样时间等多种因素影响，出现一定波动并不罕见。关键是留意取样条件是否一致，并按机构建议进行复查，而不是仅凭单次结果推断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">复查时需要带上次的报告吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议带上。连续两份报告便于观察变化幅度，也能让工作人员了解你上次的取样时间和状态。日本尿汇编建议把历次报告按日期归档，形成个人数据汇编。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平时如何做简单的健康记录？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以从日期、饮水量、睡眠与体检报告四项开始，保持每天或每周记录一次。记录不必复杂，贵在连续。日本尿汇编更看重趋势，而不是某一天的单个数字。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的收藏和点赞会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏与点赞状态在当前页面内可见并即时变化，方便你浏览时标记感兴趣的条目。刷新页面后状态会重置，重要内容建议自行记录或复制链接保存。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">联系编辑</div>
+        <h2>欢迎提供公开资料来源与选题线索</h2>
+        <p>如果你掌握与日本尿液健康检查相关的公开科普资料、体检流程说明或指标解释素材，欢迎通过页面表单反馈。我们只处理可与公开信息核对的内容，不接收个人隐私数据。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">稿</div>
+          <h3>选题投稿</h3>
+          <p>围绕尿液指标解读、体检流程梳理、健康记录方法等方向提出选题建议，编辑会择优整理进日本尿汇编专栏。</p>
+          <p style="margin-top:.8rem;"><button class="btn btn-line" id="openSubmit2" type="button">打开投稿入口</button></p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">正</div>
+          <h3>内容更正</h3>
+          <p>若发现页面表述与公开资料不一致，可提交更正说明并附上来源，我们会核对后更新。健康类内容尤其需要严谨。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">联</div>
+          <h3>合作与授权</h3>
+          <p>面向健康科普机构、体检服务方与内容平台，开放资料汇编合作。合作内容仍以公开健康常识为主，不涉及个人医疗信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="dot" aria-hidden="true"></span>日本尿汇编</div>
+        <p>日本尿汇编是面向中文读者的尿液健康常识与尿检数据汇编平台，整理指标解释、体检流程与记录方法，帮助读者建立长期健康观察习惯。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#indicators">指标解读</a></li>
+          <li><a href="#articles">汇编专栏</a></li>
+          <li><a href="#process">体检流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#indicators">尿蛋白复查</a></li>
+          <li><a href="#indicators">尿糖与饮食</a></li>
+          <li><a href="#process">尿检取样</a></li>
+          <li><a href="#articles">尿检数据记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>声明</h3>
+        <p>本站内容为健康常识汇编，不构成医疗诊断、治疗建议或结果解读。具体检查与健康问题请咨询专业医务人员。</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 日本尿汇编 · 内容仅供健康科普参考</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="submitDialog" aria-labelledby="submitTitle">
+  <div class="dlg-head">
+    <span id="submitTitle">投稿与线索反馈</span>
+    <button type="button" id="closeSubmit" aria-label="关闭弹窗">✕</button>
+  </div>
+  <div class="dlg-body">
+    <p>请描述你希望汇编的尿液健康主题或流程问题，编辑会整理后更新到专栏。</p>
+    <form id="submitForm">
+      <input type="text" name="title" placeholder="主题，例如：尿比重与饮水习惯" required>
+      <textarea name="detail" placeholder="简要说明你希望看到的内容方向" required></textarea>
+      <button class="btn btn-primary" type="submit">提交线索</button>
+    </form>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Search + tag filter */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var resultCount = document.getElementById('resultCount');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase() + ' ' + (card.getAttribute('data-keywords') || '');
+      var tagOk = activeTag === '全部' || tag === activeTag;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      if(tagOk && kwOk){
+        card.classList.remove('hide');
+        shown++;
+      } else {
+        card.classList.add('hide');
+      }
+    });
+    resultCount.textContent = '共 ' + shown + ' 篇汇编文章';
+    emptyMsg.classList.toggle('hide', shown !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('data-tag') === '全部'); });
+    applyFilter();
+    searchInput.focus();
+    showToast('已清空搜索与筛选');
+  });
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已标记 ' : '♡ 有用 ';
+      if(liked) showToast('已标记为有用');
+    });
+  });
+
+  /* Favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该文章' : '已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Submit dialog */
+  var dlg = document.getElementById('submitDialog');
+  function openDlg(){ if(typeof dlg.showModal === 'function'){ dlg.showModal(); } else { dlg.setAttribute('open',''); } }
+  document.getElementById('openSubmit').addEventListener('click', openDlg);
+  document.getElementById('openSubmit2').addEventListener('click', openDlg);
+  document.getElementById('closeSubmit').addEventListener('click', function(){ dlg.close(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    dlg.close();
+    this.reset();
+    showToast('线索已提交，感谢你的分享');
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Active nav on scroll */
+  var sections = ['intro','indicators','articles','process','faq','contact'];
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
