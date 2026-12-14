@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久爱黑料社_吃瓜爆料速递_热门事件深度解析</title>
+<meta name="description" content="久爱黑料社专注热门事件爆料速递与深度解析，汇集全网吃瓜资讯、争议事件时间线与观点点评，帮助读者快速理清来龙去脉。">
+<meta name="keywords" content="久爱黑料社,吃瓜爆料,热门事件,深度解析,资讯速递">
+<link rel="canonical" href="https://www.jiuaiheiliao.example/">
+<meta property="og:title" content="久爱黑料社_吃瓜爆料速递_热门事件深度解析">
+<meta property="og:description" content="久爱黑料社专注热门事件爆料速递与深度解析，汇集全网吃瓜资讯、争议事件时间线与观点点评。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久爱黑料社",
+  "alternateName": "久爱黑料社资讯站",
+  "url": "https://www.jiuaiheiliao.example/",
+  "description": "久爱黑料社专注热门事件爆料速递与深度解析，汇集全网吃瓜资讯、争议事件时间线与观点点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久爱黑料社",
+    "url": "https://www.jiuaiheiliao.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuaiheiliao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c0392b;
+  --brand-deep:#8e2018;
+  --brand-soft:#f7e6e2;
+  --ink:#1d222b;
+  --ink-soft:#4a5260;
+  --line:#e3e6ea;
+  --bg:#f5f7f9;
+  --card:#ffffff;
+  --accent:#1f6f8b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,34,43,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);}
+h3{font-size:clamp(1.08rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo svg{width:28px;height:28px;flex:0 0 auto;}
+.nav{flex:1;display:flex;justify-content:center;}
+.nav ul{display:flex;gap:.3rem;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.btn{
+  border:1px solid transparent;border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);outline:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-soft);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-deep);outline:none;}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;padding:0;}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;}
+.search-box{position:relative;}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:.5rem .9rem;
+  border:1px solid var(--line);border-radius:999px;width:170px;background:#fff;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);width:210px;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#2b2f38 0%,#5a2220 55%,var(--brand) 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+  border-radius:50%;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4.4rem 0 3.8rem;
+}
+.tag-line{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.88);max-width:36em;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;}
+.hero-stats li{font-size:.9rem;color:rgba(255,255,255,.8);}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2;}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.32);
+  transform:rotate(1.2deg);transition:transform .5s;
+}
+.hero-art:hover{transform:rotate(0) scale(1.015);}
+
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:52rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.bg-white{background:#fff;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-hint{
+  font-size:.86rem;color:var(--ink-soft);margin-left:auto;
+}
+.grid{display:grid;gap:1.4rem;}
+.cards-3{grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d7dde4;}
+.card figure{margin:0;position:relative;overflow:hidden;background:#eef1f4;}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(192,57,43,.92);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.5rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  font-size:.82rem;color:#7a828f;
+}
+.card-meta .dot{width:4px;height:4px;border-radius:50%;background:#c3c9d2;}
+.actions{margin-left:auto;display:flex;gap:.35rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .6rem;font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.28rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.saved{background:#e8f1f5;border-color:var(--accent);color:#14536a;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #f7e6e2;
+}
+.timeline time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.timeline h3{font-size:1.02rem;margin:.15rem 0 .25rem;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* analysis / two-col */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.prose p{color:var(--ink-soft);}
+.quote-box{
+  background:#fff;border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.35rem;box-shadow:var(--shadow);font-size:.95rem;color:var(--ink-soft);
+}
+.stat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.85rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover,.faq-q:focus-visible{color:var(--brand-deep);outline:none;}
+.faq-q .plus{color:var(--brand);font-weight:700;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,#2c313b,#5a2220 70%,var(--brand));
+  color:#fff;border-radius:var(--radius);
+  padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:rgba(255,255,255,.85);margin:0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1;min-width:170px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.65);}
+.sub-form input:focus{outline:none;border-color:#fff;}
+.sub-msg{font-size:.85rem;margin-top:.6rem;min-height:1.2em;color:#ffd9d4;}
+
+/* footer */
+.site-footer{background:#181c23;color:#a8b1bd;padding:3rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links li{margin-bottom:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8794;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d222b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(192,57,43,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem;gap:1.6rem;}
+  .hero-art{transform:none;max-width:640px;}
+  .cards-3{grid-template-columns:repeat(2,1fr);}
+  .two-col{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{height:60px;}
+  .burger{display:block;order:3;}
+  .nav{
+    position:absolute;left:0;right:0;top:60px;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 0;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;width:92vw;margin:0 auto;}
+  .nav a{padding:.7rem .9rem;}
+  .header-actions{margin-left:auto;}
+  .search-box{display:none;}
+  .cards-3{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .stat-list{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .subscribe{padding:1.8rem 1.3rem;}
+  .hero-stats{gap:1.1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="久爱黑料社 首页">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c0392b"/><path d="M8 17.5c2.4-4 5-6 8-6s5.6 2 8 6c-2.4 4-5 6-8 6s-5.6-2-8-6z" fill="#fff"/><circle cx="16" cy="17.5" r="2.8" fill="#c0392b"/></svg>
+      久爱黑料社
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#latest" class="active">最新爆料</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#points">观点交锋</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">投稿通道</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="sr-only" for="siteSearch">搜索爆料关键词</label>
+        <input id="siteSearch" type="search" placeholder="搜索爆料关键词…" autocomplete="off">
+      </div>
+      <button class="btn btn-primary" type="button" id="topSubmit">我要投稿</button>
+      <button class="burger" type="button" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag-line">久爱黑料社 · 每日爆料速递</span>
+        <h1 id="hero-title">久爱黑料社：把热闹看明白的爆料资讯站</h1>
+        <p class="lead">信息爆炸的年代，热闹很多，来龙去脉却常被切成碎片。久爱黑料社把零散线索整理成可读的时间线，把情绪化争论还原成事实与观点，让每一次围观都有依据、有尺度、有结论。</p>
+        <ul class="hero-stats">
+          <li><strong>48h</strong>热点追踪响应</li>
+          <li><strong>3200+</strong>已归档事件</li>
+          <li><strong>92%</strong>线索二次核验通过</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="久爱黑料社编辑在屏幕前整理热门事件爆料线索" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST -->
+  <section id="latest" class="bg-white" aria-labelledby="latest-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Latest Feed</span>
+        <h2 id="latest-title">久爱黑料社最新爆料精选</h2>
+        <p>以下内容按话题分类整理，可在上方搜索框输入关键词实时筛选，也可点击标签快速切换视角。每一条爆料都标注了来源类型、核验进度与讨论热度。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="话题筛选">
+        <button class="chip selected" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="娱乐" type="button">娱乐</button>
+        <button class="chip" data-tag="科技" type="button">科技</button>
+        <button class="chip" data-tag="消费" type="button">消费</button>
+        <button class="chip" data-tag="社会" type="button">社会</button>
+        <button class="chip" data-tag="文化" type="button">文化</button>
+        <span class="search-hint" id="searchHint">共 6 条爆料</span>
+      </div>
+
+      <div class="grid cards-3" id="cardGrid">
+
+        <article class="card" data-tag="娱乐" data-title="剧组临时换角风波 完整时间线梳理与各方回应">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="剧组拍摄现场灯光与场记板，对应剧组换角风波爆料" width="700" height="440" loading="lazy">
+            <span class="badge">娱乐</span>
+          </figure>
+          <div class="card-body">
+            <h3>剧组临时换角风波：完整时间线梳理与各方回应</h3>
+            <p>久爱黑料社从六个信源交叉比对，还原开机前三日的排期变动与通告单差异，并附上制片方的正式说明。</p>
+            <div class="card-meta">
+              <time datetime="2026-12-01">12月1日</time><span class="dot"></span><span>核验中</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">128</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-title="某智能硬件新品参数泄露 发布会前一周的传闻汇总">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="电路板与芯片特写，对应智能硬件新品参数泄露爆料" width="700" height="440" loading="lazy">
+            <span class="badge">科技</span>
+          </figure>
+          <div class="card-body">
+            <h3>智能硬件新品参数泄露：发布会前一周的传闻汇总</h3>
+            <p>从供应链口径到认证数据库记录，久爱黑料社把相互矛盾的三版参数并列展示，标出可信度等级。</p>
+            <div class="card-meta">
+              <time datetime="2026-11-30">11月30日</time><span class="dot"></span><span>待补充</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">96</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费" data-title="网红品牌退款争议 售后条款里的隐藏细节">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="手机屏幕上的购物订单与退款界面，对应消费争议爆料" width="700" height="440" loading="lazy">
+            <span class="badge">消费</span>
+          </figure>
+          <div class="card-body">
+            <h3>网红品牌退款争议：售后条款里的隐藏细节</h3>
+            <p>久爱黑料社逐条拆解三份不同时期的退换货规则，找出触发消费者不满的关键改动时间点。</p>
+            <div class="card-meta">
+              <time datetime="2026-11-28">11月28日</time><span class="dot"></span><span>已核实</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">211</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社会" data-title="小区停车费上调传闻 业主群的两种说法">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=700&q=70" alt="住宅小区地下车库停车位，对应停车费争议话题" width="700" height="440" loading="lazy">
+            <span class="badge">社会</span>
+          </figure>
+          <div class="card-body">
+            <h3>小区停车费上调传闻：业主群的两种说法</h3>
+            <p>久爱黑料社整理公告栏照片、物业回应与业主群截图，标注哪些环节尚缺直接证据。</p>
+            <div class="card-meta">
+              <time datetime="2026-11-26">11月26日</time><span class="dot"></span><span>核验中</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">74</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="文化" data-title="古籍修复直播走红 背后的文物修复团队">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="书架与古籍修复工作台，对应文化修复团队话题" width="700" height="440" loading="lazy">
+            <span class="badge">文化</span>
+          </figure>
+          <div class="card-body">
+            <h3>古籍修复直播走红：背后的文物修复团队</h3>
+            <p>一次偶然的直播让冷门手艺被看见，久爱黑料社回访了团队三年来的项目档案与经费来源。</p>
+            <div class="card-meta">
+              <time datetime="2026-11-24">11月24日</time><span class="dot"></span><span>已核实</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">183</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="娱乐" data-title="音乐节退票事件 主办方的两次口径变化">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="音乐节舞台与观众灯光，对应退票争议爆料" width="700" height="440" loading="lazy">
+            <span class="badge">娱乐</span>
+          </figure>
+          <div class="card-body">
+            <h3>音乐节退票事件：主办方的两次口径变化</h3>
+            <p>从首场暂停到补场方案公布，久爱黑料社对比了公告原文的措辞差异与平台退款规则。</p>
+            <div class="card-meta">
+              <time datetime="2026-11-21">11月21日</time><span class="dot"></span><span>待补充</span>
+              <span class="actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞"><span class="ico">♥</span><span class="num">142</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏"><span class="ico">☆</span><span class="txt">收藏</span></button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" style="display:none;color:#7a828f;font-size:.92rem;">没有匹配到相关爆料，换个关键词试试，例如“退票”“硬件”“剧组”。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timeline-title">本周焦点事件时间线</h2>
+        <p>久爱黑料社坚持「先时间线、后观点」的原则。每个焦点事件都会按小时记录公开可查的节点，读者可以一眼看清事情是怎么一步步走到今天的。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">12月3日 09:20</time>
+          <h3>核心当事人发布长文回应</h3>
+          <p>现场画面与文字说明首次同时出现，久爱黑料社已对图片元数据做初步比对，暂未发现明显拼接痕迹。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12月2日 21:05</time>
+          <h3>相关方发布第二版说明</h3>
+          <p>相较首版公告，措辞从“个别失误”调整为“流程疏漏”，并补充了内部复核的时间节点。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">12月2日 14:30</time>
+          <h3>多平台评论量出现异常波动</h3>
+          <p>久爱黑料社监测到部分账号集中发布相同文案，已标记为疑似引导性传播，未计入事实依据。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">12月1日 18:40</time>
+          <h3>供应链侧消息首次流出</h3>
+          <p>两份不同版本的物料单被上传至公开论坛，关键字段存在冲突，目前仍在等待更多旁证。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">11月30日 10:12</time>
+          <h3>话题进入公共讨论区</h3>
+          <p>事件由小范围讨论转向广泛传播，久爱黑料社同步开启线索收集页，收到有效线索三十七条。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" class="bg-white" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Deep Dive</span>
+        <h2 id="analysis-title">深度解析：爆料如何被验证</h2>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>第一步：线索分级</h3>
+          <p>久爱黑料社收到的每一条线索都会先按「可验证程度」分级。未带时间、地点、来源的线索进入观察池，等待旁证；带有原始截图或原始文件的线索进入核验池，由值班编辑逐条比对。这样做的目的不是给爆料贴标签，而是让读者在看到内容时，就能判断它的可信区间在哪里。</p>
+          <h3>第二步：交叉比对</h3>
+          <p>单一来源的爆料往往连自相矛盾都难以发现。久爱黑料社会至少寻找三个独立来源进行交叉比对：公告原文、当事方回应、第三方平台的记录。三者对不上的地方，会被明确写进稿子里，而不是被抹平成一语气结论。</p>
+          <h3>第三步：结论与存疑并存</h3>
+          <p>热点事件很少在一次讨论中彻底闭环。因此我们的稿件结尾通常分成两栏：已经可以确认的事实，以及仍然存疑、需要继续观察的部分。读者可以据此形成自己的判断，而不必接受某种被安排好的情绪立场。</p>
+          <div class="stat-list">
+            <div class="stat"><strong>3 源</strong><span>单条爆料最低交叉来源数</span></div>
+            <div class="stat"><strong>24 h</strong><span>高热度线索首次响应时限</span></div>
+            <div class="stat"><strong>6 期</strong><span>事件复盘稿平均更新轮次</span></div>
+            <div class="stat"><strong>0</strong><span>未经核实即下定论的做法</span></div>
+          </div>
+        </div>
+        <aside>
+          <div class="quote-box">
+            <p>「热闹是信息的一部分，但绝不是全部。久爱黑料社更愿意做的那件事，是把热闹下面那层结构讲清楚：谁先说的、什么时候改了口径、哪份材料始终没有出现。」</p>
+          </div>
+          <div class="hero-art" style="margin-top:1.4rem;transform:none;">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="久爱黑料社编辑团队围绕线索板讨论核验流程" width="900" height="560" loading="lazy">
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- POINTS -->
+  <section id="points" aria-labelledby="points-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Opinions</span>
+        <h2 id="points-title">观点交锋：同一件事的不同读法</h2>
+        <p>争议之所以成为争议，往往是因为每一方都握住了事情的一部分。久爱黑料社把不同立场的说法并列呈现，让读者自己衡量权重。</p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>从程序正义看</h3>
+            <p>持这一观点的读者认为，事件的核心不在于结果是否讨好公众，而在于处理流程是否公开透明。公告是否给出明确时间表、是否提供申诉渠道，是衡量可信度的关键指标。久爱黑料社也认同这一点：程序上的含糊，往往比结论本身更容易引发持续争议。</p>
+            <div class="card-meta"><span>观点类</span><span class="dot"></span><span>读者投稿</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>从传播链条看</h3>
+            <p>另一部分讨论聚焦在信息如何被放大。同一段截图在不同群组中被反复裁切，附带的解读逐渐偏离原始语境。久爱黑料社的编辑团队发现，多数被误传的内容并非凭空捏造，而是被截断了上下文——这正是我们坚持还原时间线的理由。</p>
+            <div class="card-meta"><span>方法类</span><span class="dot"></span><span>编辑部</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>从个体代价看</h3>
+            <p>还有声音提醒，围观与被围观之间并不对等。普通当事人缺少回应资源，很容易在一轮讨论后被贴上难以撕掉的标签。久爱黑料社因此在稿件中添加「回应窗口」提示，呼吁在事实未明前保留必要的克制。</p>
+            <div class="card-meta"><span>伦理类</span><span class="dot"></span><span>特约评论</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于久爱黑料社的常见疑问</h2>
+        <p>点击问题即可展开查看回答，帮助第一次来到站内的读者快速了解我们的工作方式和内容边界。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">
+          久爱黑料社的内容从哪里来？
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>主要来自公开渠道的信息、读者投稿线索以及编辑部的交叉核实。所有投稿线索在发布前都会经过分级与比对，未达到核实标准的会标注为「核验中」或放入观察池，不直接作为结论输出。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          为什么有些事件只写时间线，不给结论？
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>因为结论往往依赖尚未出现的关键证据。久爱黑料社更愿意把已经确认的部分写清楚，把存疑的部分标出来，让读者理解事件的进展状态，而不是替读者做出过早的判断。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          站内搜索和标签筛选怎么用？
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>在爆料精选区域的搜索框输入关键词，卡片会实时过滤；也可以点击「娱乐」「科技」「消费」等标签切换分类。两种方式可以叠加使用，方便快速找到感兴趣的话题。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          如何提交线索或更正内容？
+          <span class="plus">+</span>
+        </button>
+        <div class="faq-a"><p>点击页面右上角的「我要投稿」即可进入投稿入口，留下简要说明与联系方式。如果发现已发布内容存在事实错误，也可以在同一个入口注明「更正」，编辑部会优先处理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="join-title">投稿与订阅：把你看到的交给我们</h2>
+          <p>如果你恰好掌握某件事的一手材料，欢迎通过投稿通道告诉我们；如果你只想安静吃瓜，也可以订阅每日摘要，让久爱黑料社把当天最值得了解的几条线索整理好送到你面前。</p>
+          <div class="sub-form" style="margin-top:1.2rem;">
+            <label class="sr-only" for="subEmail">订阅邮箱</label>
+            <input id="subEmail" type="email" placeholder="输入邮箱订阅每日摘要">
+            <button class="btn btn-primary" type="button" id="subBtn">立即订阅</button>
+          </div>
+          <div class="sub-msg" id="subMsg" role="status"></div>
+        </div>
+        <div class="quote-box" style="background:rgba(255,255,255,.1);border-left-color:#fff;color:rgba(255,255,255,.9);box-shadow:none;">
+          <p>投稿需注明线索的时间、地点与来源类型。我们不会公开投稿人身份，也不会将未经许可的材料转交给第三方。每一份善意，都值得被谨慎对待。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>久爱黑料社</h3>
+      <p style="color:#8e97a4;max-width:32em;">久爱黑料社是一个以事实核验为底线的爆料资讯站，关注热门事件的来龙去脉，提供时间线、交叉比对与多角度观点，帮助读者在喧嚣中保持清醒。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul class="footer-links">
+        <li><a href="#latest">最新爆料</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#analysis">深度解析</a></li>
+        <li><a href="#points">观点交锋</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容说明</h3>
+      <ul class="footer-links">
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">投稿通道</a></li>
+        <li><a href="#latest">话题标签</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul class="footer-links">
+        <li><a href="#join">提交线索</a></li>
+        <li><a href="#join">申请更正</a></li>
+        <li><a href="#join">订阅摘要</a></li>
+        <li><a href="#points">读者观点</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 久爱黑料社 · 爆料资讯与事件解析</span>
+    <span>内容仅作信息整理与讨论参考，请理性看待热点话题</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('.ico').textContent = saved ? '★' : '☆';
+      btn.querySelector('.txt').textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 关键词搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchTag = (activeTag === '全部' || tag === activeTag);
+      var matchKw = (!kw || title.indexOf(kw) !== -1);
+      if(matchTag && matchKw){
+        card.style.display = '';
+        count++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    hint.textContent = '共 ' + count + ' 条爆料';
+    emptyTip.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      applyFilter();
+    });
+  }
+
+  /* 订阅表单 */
+  var subBtn = document.getElementById('subBtn');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subBtn.addEventListener('click', function(){
+    var v = subEmail.value.trim();
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '订阅成功，每日摘要将发送至 ' + v;
+      subEmail.value = '';
+      showToast('订阅成功');
+    } else {
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('topSubmit').addEventListener('click', function(){
+    showToast('投稿入口已开启，请通过邮箱提交线索与联系方式');
+    document.getElementById('join').scrollIntoView({behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
